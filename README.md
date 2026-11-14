@@ -3,6 +3,8 @@ A software-based RISC-V emulator implemented in Petit Computer 4 (SmileBASIC).
 
 I explain the details in [Japanese.](#日本語)
 
+The Ixxx.bin file is a split part obtained from [link](https://github.com/cnlohr/mini-rv32ima-images/raw/master/images/linux-6.1.14-rv32nommu-cnl-1.zip).
+
 ## Linux
 Send all files using the tool below.
 
@@ -28,3 +30,4 @@ AIとノリで作ったプチコン4上でRISC-V EmulatorとLinuxです
 できるようになり次第公開リンクを乗せる予定です
 
 PCなどを使って送らねばなりませんが、ご了承ください
+
