@@ -19,3 +19,12 @@ Send all files using the tool below.
 [Mac Send Tool](https://github.com/kazenif/Petit4Send_for_mac)
 
 # 日本語
+AIとノリで作ったプチコン4上でRISC-V EmulatorとLinuxです
+
+すべて入れて起動させるとLinuxが起動するはずです
+
+今の所、プチコンのサーバーが死んでるため、アップロードできません
+
+できるようになり次第公開リンクを乗せる予定です
+
+PCなどを使って送らねばなりませんが、ご了承ください
